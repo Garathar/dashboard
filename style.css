@@ -9,7 +9,9 @@ body, html{
 }
 .sidebar{
     grid-area: 1 / 1 / 3 / 2;
-    background-color: blue;
+    background-color: rgb(35, 128, 216);
+    color: #FFFFFF;
+    font-family: 'Courier New', Courier, monospace;
 }
 .header{
     grid-area: 1 / 2 / 2 / 3;
@@ -26,12 +28,57 @@ body, html{
     height: 100%;
 }
 #search{
-    border-radius: 1em%;
+    border-radius: 1em;
     font-size: large;
 }
 button{
     color: rgb(255, 255, 255);
     background-color: rgb(35, 128, 216);
+    border-radius: 2em;
+    height: 3em;
+    width: 6em;
+    border-color: transparent;
+}
+.buttons{
+    display: flex;
+    gap: 1.5em
+}
+.card{
+    background-color: #FFFFFF;
+    color: black;
+    text-align: center;
+    height: 200px;
     border-radius: 1em;
-    gap: 5em;
+    box-shadow: inset 12px 0 gold, 5px 5px 10px gray;
+}
+.main-content{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+ul{
+    font-weight: bold;
+    gap: 1em;
+    list-style-type: none;
+    padding: 3em 0;
+}
+li{
+    display: flex;
+    align-items: center;
+    padding: 1em; 
+    gap: 1em;
+}
+li>p{
+    font-size: 1.7em;
+    margin: 0;
+}
+li:hover{
+    background-color: rgb(25, 94, 158);
+}
+svg{
+    fill: #FFFFFF;
 }
