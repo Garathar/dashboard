@@ -15,14 +15,14 @@ body, html{
 }
 .header{
     grid-area: 1 / 2 / 2 / 3;
-    background-color: red;
+    background-color: rgb(255, 255, 255);
     display: grid;
     grid-template-columns: 3fr 1fr;
     padding: 0 2em;
+    align-items: center;
 }
 .main-content{
-    grid-area: 2 / 2;
-    background-color: orange;
+    grid-area: 1 / 1;
 }
 .container{
     height: 100%;
@@ -30,6 +30,13 @@ body, html{
 #search{
     border-radius: 1em;
     font-size: large;
+    border-color: transparent;
+    width: 25em;
+    background-color: rgba(226, 232, 240)
+}
+.header .search{
+    display: flex;
+    align-items: center;
 }
 button{
     color: rgb(255, 255, 255);
@@ -46,12 +53,23 @@ button{
 .card{
     background-color: #FFFFFF;
     color: black;
-    text-align: center;
+    text-align: justify;
     height: 200px;
     border-radius: 1em;
+    padding: 1.5em 1em;
     box-shadow: inset 12px 0 gold, 5px 5px 10px gray;
+    display: grid;
+    grid-template-rows: 0.5fr 1fr;
 }
-.main-content{
+.card>p{
+    margin: 0;
+}
+.card-buttons{
+    display: flex;
+    gap: 1em;
+    justify-content: end;
+}
+.cards{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 15px;
@@ -80,5 +98,59 @@ li:hover{
     background-color: rgb(25, 94, 158);
 }
 svg{
-    fill: #FFFFFF;
+    fill: #ffffff;
+}
+.header svg, .card svg{
+    fill: #000000;
+}
+.title{
+    font-weight: bold;
+    size: 12px;
+}
+.user{
+    display: flex;
+    align-items: center;
+}
+.user>p{
+    font-size: 1.5em;
+    font-weight: bold;
+}
+.hero{
+    display:grid;
+    grid-template-columns: 3fr 1.5fr;
+    background-color: rgba(226, 232, 240);
+    gap: 1.5em;
+    padding: 1em;
+}
+.main-content>p, .trending>p, .side-announcements>p{
+    font-size: 1.3em;
+}
+.announcements, .trending-users{
+    background-color: rgba(255,255,255);
+    padding: 1em;
+    border-radius: 0.5em;
+}
+.announcement p:not(.title){
+    color: #636363;
+}
+.announcement:not(:last-child){
+    border-bottom: solid 1px #636363;
+}
+.trending-user>p{
+    margin: 0;
+}
+.trending-user>p:nth-child(even){
+    color: #636363;
+}
+.user>p{
+    margin: 0;
+}
+.main-account>p{
+    margin: 0;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+.main-account>p:nth-child(even){
+    font-size: 2em;
+    font-weight: bold;
 }
